@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:06:34.235724+00:00",
+  "generated_at": "2026-12-25T18:08:08.501805+00:00",
   "summary": {
     "healthy": 4,
     "degraded": 0,
@@ -11,15 +11,15 @@
     {
       "name": "Wealth Excel",
       "url": "https://www.wealth-excel.com",
-      "checked_at": "2026-12-24T18:06:29.885733+00:00",
+      "checked_at": "2026-12-25T18:08:07.646004+00:00",
       "status": "healthy",
-      "http_status": 200,
-      "response_time_ms": 2475,
-      "final_url": "https://wealth-excel.com/",
+      "http_status": 202,
+      "response_time_ms": 185,
+      "final_url": "https://www.wealth-excel.com/",
       "ssl": {
         "valid": true,
         "expires": "2027-01-28T19:20:08+00:00",
-        "days_left": 35
+        "days_left": 34
       },
       "malware": {
         "status": "clean",
@@ -58,15 +58,15 @@
     {
       "name": "PreTax Wealth",
       "url": "https://www.pretaxwealth.com",
-      "checked_at": "2026-12-24T18:06:32.811846+00:00",
+      "checked_at": "2026-12-25T18:08:08.062264+00:00",
       "status": "healthy",
       "http_status": 200,
-      "response_time_ms": 105,
+      "response_time_ms": 70,
       "final_url": "https://www.pretaxwealth.com/",
       "ssl": {
         "valid": true,
         "expires": "2027-02-09T08:08:44+00:00",
-        "days_left": 46
+        "days_left": 45
       },
       "malware": {
         "status": "clean",
@@ -105,15 +105,15 @@
     {
       "name": "CGF 101",
       "url": "https://www.cgf101.com",
-      "checked_at": "2026-12-24T18:06:33.183447+00:00",
+      "checked_at": "2026-12-25T18:08:08.192342+00:00",
       "status": "healthy",
       "http_status": 200,
-      "response_time_ms": 220,
+      "response_time_ms": 103,
       "final_url": "https://cgf101.com/",
       "ssl": {
         "valid": true,
         "expires": "2027-03-02T21:04:52+00:00",
-        "days_left": 68
+        "days_left": 67
       },
       "malware": {
         "status": "clean",
@@ -152,15 +152,15 @@
     {
       "name": "Excel Tax",
       "url": "https://www.exceltax.com",
-      "checked_at": "2026-12-24T18:06:33.602272+00:00",
+      "checked_at": "2026-12-25T18:08:08.370759+00:00",
       "status": "healthy",
       "http_status": 200,
-      "response_time_ms": 369,
+      "response_time_ms": 83,
       "final_url": "https://exceltax.com/",
       "ssl": {
         "valid": true,
         "expires": "2027-02-18T01:51:07+00:00",
-        "days_left": 55
+        "days_left": 54
       },
       "malware": {
         "status": "clean",
