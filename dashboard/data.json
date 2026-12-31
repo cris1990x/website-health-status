@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T23:17:51.523071+00:00",
+  "generated_at": "2026-12-31T19:17:11.611799+00:00",
   "summary": {
-    "healthy": 3,
-    "degraded": 1,
+    "healthy": 4,
+    "degraded": 0,
     "down": 0,
     "malware_clean": 4,
     "malware_threats": 0
@@ -11,15 +11,15 @@
     {
       "name": "Wealth Excel",
       "url": "https://www.wealth-excel.com",
-      "checked_at": "2026-12-30T23:17:45.266259+00:00",
+      "checked_at": "2026-12-31T19:17:10.195494+00:00",
       "status": "healthy",
-      "http_status": 200,
-      "response_time_ms": 936,
-      "final_url": "https://wealth-excel.com/",
+      "http_status": 202,
+      "response_time_ms": 205,
+      "final_url": "https://www.wealth-excel.com/",
       "ssl": {
         "valid": true,
         "expires": "2027-03-29T18:23:13+00:00",
-        "days_left": 88
+        "days_left": 87
       },
       "malware": {
         "status": "clean",
@@ -58,15 +58,15 @@
     {
       "name": "PreTax Wealth",
       "url": "https://www.pretaxwealth.com",
-      "checked_at": "2026-12-30T23:17:46.541443+00:00",
+      "checked_at": "2026-12-31T19:17:10.732874+00:00",
       "status": "healthy",
       "http_status": 200,
-      "response_time_ms": 784,
+      "response_time_ms": 90,
       "final_url": "https://www.pretaxwealth.com/",
       "ssl": {
         "valid": true,
         "expires": "2027-02-09T08:08:44+00:00",
-        "days_left": 40
+        "days_left": 39
       },
       "malware": {
         "status": "clean",
@@ -105,10 +105,10 @@
     {
       "name": "CGF 101",
       "url": "https://www.cgf101.com",
-      "checked_at": "2026-12-30T23:17:47.410126+00:00",
-      "status": "degraded",
+      "checked_at": "2026-12-31T19:17:11.031555+00:00",
+      "status": "healthy",
       "http_status": 200,
-      "response_time_ms": 3043,
+      "response_time_ms": 183,
       "final_url": "https://cgf101.com/",
       "ssl": {
         "valid": true,
@@ -147,22 +147,20 @@
         "source": "moz_da",
         "detail": "Moz DA 11/100 \u00b7 PA 41 \u00b7 Healthy standing. Linking roots: 193 \u00b7 Backlinks: 1388 \u00b7 Spam score 3%."
       },
-      "issues": [
-        "Slow response: 3043ms"
-      ]
+      "issues": []
     },
     {
       "name": "Excel Tax",
       "url": "https://www.exceltax.com",
-      "checked_at": "2026-12-30T23:17:50.650095+00:00",
+      "checked_at": "2026-12-31T19:17:11.337031+00:00",
       "status": "healthy",
       "http_status": 200,
-      "response_time_ms": 672,
+      "response_time_ms": 140,
       "final_url": "https://exceltax.com/",
       "ssl": {
         "valid": true,
         "expires": "2027-02-18T01:51:07+00:00",
-        "days_left": 49
+        "days_left": 48
       },
       "malware": {
         "status": "clean",
